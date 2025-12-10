@@ -1,0 +1,4 @@
+Complaint_ID,Student_ID,Complaint_Text,Status,Priority,Resolver_Reply,Timestamp,Chat_Messages
+1,1001,"AC is not working in ibm lab",Closed,Low,"we will check it",2025-12-05 11:44:08,"Student|11:51:32|ok sir;;"
+2,1002,"fan is not running in rk315",Closed,Low,"we will solve it",2025-12-05 11:47:02,"Student|11:52:23|ok sir;;"
+
